@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería D'SOFI</title>
+</head>
+<body>
+
+    <header>
+        <h1>Librería D'SOFI</h1>
+        <nav>
+            <a href="#inicio">Inicio</a> |
+            <a href="#quienes-somos">Quiénes Somos</a> |
+            <a href="#servicios">Servicios o Productos</a> |
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Bienvenido a nuestra librería. Aquí encontrarás útiles, libros y papelería.</p>
+        </section>
+
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+            <article>
+                <p>
+                    En Librería D'SOFI ayudamos a estudiantes, familias y trabajadores a conseguir lo que necesitan para estudiar y trabajar cada día. Ofrecemos útiles escolares, cuadernos, lápices, cartulinas, libros y materiales de oficina a precios cómodos. Nos importa atender con amabilidad, tener variedad disponible y hacer que comprar sea rápido y sencillo. Queremos ser un espacio confiable en nuestro sector, apoyando las tareas escolares, los proyectos universitarios y las actividades del día a día con productos útiles y de buena calidad. Cada cliente es importante para nosotros y buscamos mejorar siempre nuestro servicio para que encuentres todo en un mismo lugar sin perder tiempo.
+                </p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ct5PKwzxVjZDFMqlUbAf8TktblxiXMQ7QxfCEMx0Ja-hK3fqYRYfiQ9e&s=10" alt="Librería D'SOFI" width="300">
+            </article>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios o Productos</h2>
+            <ul>
+                <li>Útiles escolares</li>
+                <li>Artículos de oficina</li>
+                <li>Libros y textos</li>
+                <li>Impresiones y copias</li>
+            </ul>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/5Qvu6URSYkI?si=Co6yDNq9OFXKxuw5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <aside>
+            <h3>Información extra</h3>
+            <p>Horario: Lunes a sábado de 8:00 a 19:00. Descuentos en listas escolares.</p>
+        </aside>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Correo: libreriadsofi@gmail.com</p>
+            <p>Teléfono: 0984552038</p>
+            <p>Dirección: Milagro, Ecuador</p>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>Daniel Arévalo - Desarrollo de Aplicaciones Web - 2026</p>
+    </footer>
+
+</body>
+</html>
