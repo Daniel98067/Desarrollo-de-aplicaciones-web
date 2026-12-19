@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ff7cf2;
+}
+
+section {
+  background-color: rgb(108, 226, 255);
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+}
